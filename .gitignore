@@ -1,0 +1,13 @@
+# Ignore virtual environment
+venv/
+# Ignore compiled files
+__pycache__/
+*.pyc
+# Ignore Django database and migrations
+db.sqlite3
+migrations/
+# Ignore VSCode settings
+.vscode/
+# Ignore OS-specific files
+.DS_Store
+
